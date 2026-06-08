@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pesan buat kamu</title>
+
+<style>
+    body{
+        font-family: Arial, sans-serif;
+        background: linear-gradient(135deg,#ffd1dc,#ffe8f0);
+        text-align:center;
+        padding-top:100px;
+    }
+
+    .card{
+        background:white;
+        width:80%;
+        max-width:500px;
+        margin:auto;
+        padding:30px;
+        border-radius:20px;
+        box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    h1{
+        color:#ff4f81;
+    }
+
+    button{
+        padding:12px 25px;
+        border:none;
+        border-radius:10px;
+        font-size:18px;
+        cursor:pointer;
+        margin-top:20px;
+    }
+
+    #btn{
+        background:#ff4f81;
+        color:white;
+    }
+
+    #pesan{
+        margin-top:20px;
+        font-size:20px;
+        color:#333;
+        display:none;
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+
+    <!-- GANTI JUDUL DI SINI -->
+    <h1>Oi desti😊</h1>
+
+    <!-- GANTI DESKRIPSI DI SINI -->
+    <p>a-anu aku mau bilang sesuatu sama kamu...</p>
+
+    <button id="btn" onclick="tampilkanPesan()">
+        coba pencet 
+    </button>
+
+    <!-- GANTI PESAN RAHASIA DI SINI -->
+    <div id="pesan">
+        a-anu aku kangen sama kamu?😣
+    </div>
+
+</div>
+
+<script>
+function tampilkanPesan(){
+    document.getElementById("pesan").style.display = "block";
+}
+</script>
+
+</body>
+</html>
